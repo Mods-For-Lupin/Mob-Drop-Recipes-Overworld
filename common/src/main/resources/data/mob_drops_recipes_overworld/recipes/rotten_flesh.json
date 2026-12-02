@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "item": "minecraft:beef"
+    },
+    "S": {
+      "item": "minecraft:wheat_seeds"
+    }
+  },
+  "pattern": [
+    "   ",
+    "SM ",
+    "   "
+  ],
+  "result": {
+    "item": "minecraft:rotten_flesh"
+  },
+  "show_notification": true
+}

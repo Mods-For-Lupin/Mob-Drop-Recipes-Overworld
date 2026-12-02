@@ -2,6 +2,8 @@ package io.github.jason13official.mob_drops_recipes_overworld.platform;
 
 import io.github.jason13official.mob_drops_recipes_overworld.platform.services.IPlatformHelper;
 import java.nio.file.Path;
+import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
+import net.minecraft.world.item.CreativeModeTab;
 import net.fabricmc.loader.api.FabricLoader;
 
 public class FabricPlatformHelper implements IPlatformHelper {
@@ -28,5 +30,11 @@ public class FabricPlatformHelper implements IPlatformHelper {
   public Path getGameDirectory() {
 
     return FabricLoader.getInstance().getGameDir();
+  }
+
+  @Override
+  public CreativeModeTab.Builder tabBuilder() {
+
+    return FabricItemGroup.builder();
   }
 }
