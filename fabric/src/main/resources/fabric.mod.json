@@ -16,10 +16,10 @@
   "environment": "*",
   "entrypoints": {
     "main": [
-      "io.github.jason13official.examplemod.ExampleModFabric"
+      "io.github.jason13official.mob_drops_recipes_overworld.MobDropsRecipesOverworldFabric"
     ],
     "client": [
-      "io.github.jason13official.examplemod.ExampleModClientFabric"
+      "io.github.jason13official.mob_drops_recipes_overworld.MobDropsRecipesOverworldClientFabric"
     ]
   },
   "mixins": [
@@ -32,9 +32,6 @@
     "minecraft": "${fabric_minecraft_version_range}",
     "java": ">=17",
     "monolib": "*"
-  },
-  "suggests": {
-    "another-mod": "*"
   }
 }
   
