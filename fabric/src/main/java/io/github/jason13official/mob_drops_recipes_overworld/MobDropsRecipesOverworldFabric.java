@@ -10,17 +10,12 @@ import io.github.jason13official.mob_drops_recipes_overworld.impl.common.registr
 import java.util.function.BiConsumer;
 import java.util.function.Consumer;
 import net.fabricmc.api.ModInitializer;
-import net.fabricmc.fabric.api.resource.ResourceManagerHelper;
-import net.fabricmc.fabric.api.resource.SimpleSynchronousResourceReloadListener;
-import net.fabricmc.fabric.impl.resource.DataResourceLoaderImpl;
-import net.fabricmc.fabric.impl.resource.FabricResourceReloader;
-import net.fabricmc.fabric.impl.resource.ResourceLoaderImpl;
+import net.fabricmc.fabric.api.resource.v1.ResourceLoader;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.packs.PackType;
 import net.minecraft.server.packs.resources.ResourceManager;
-import net.minecraft.server.packs.resources.ResourceManagerReloadListener;
 import net.minecraft.server.packs.resources.SimplePreparableReloadListener;
 import net.minecraft.util.profiling.ProfilerFiller;
 
@@ -39,7 +34,7 @@ public class MobDropsRecipesOverworldFabric implements ModInitializer {
 
     MobDropsRecipesOverworld.init();
 
-    DataResourceLoaderImpl.get(PackType.SERVER_DATA).registerReloadListener(MobDropsRecipesOverworld.identifier(Constants.MOD_ID), new ResourceReloadListener());
+    ResourceLoader.get(PackType.SERVER_DATA).registerReloadListener(MobDropsRecipesOverworld.identifier(Constants.MOD_ID), new ResourceReloadListener());
   }
 
   public <T> void bind(Registry<T> registry, Consumer<BiConsumer<T, Identifier>> source) {

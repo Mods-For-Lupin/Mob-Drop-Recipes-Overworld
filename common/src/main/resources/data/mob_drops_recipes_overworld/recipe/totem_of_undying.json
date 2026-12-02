@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:emerald",
+    "O": "minecraft:ender_eye"
+  },
+  "pattern": [
+    "EOE",
+    "EEE",
+    " E "
+  ],
+  "result": {
+    "id": "minecraft:totem_of_undying"
+  },
+  "show_notification": true
+}

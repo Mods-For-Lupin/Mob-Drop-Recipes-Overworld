@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "e2i",
+  "key": {
+    "E": "mob_drops_recipes_overworld:overworld_essence_uncommon"
+  },
+  "pattern": [
+    "   ",
+    "EE ",
+    "EE "
+  ],
+  "result": {
+    "id": "minecraft:prismarine_shard"
+  },
+  "show_notification": true
+}

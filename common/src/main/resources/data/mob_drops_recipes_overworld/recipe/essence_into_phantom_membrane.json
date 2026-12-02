@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "e2i",
+  "key": {
+    "E": "mob_drops_recipes_overworld:overworld_essence_rare"
+  },
+  "pattern": [
+    "   ",
+    "EE ",
+    "   "
+  ],
+  "result": {
+    "id": "minecraft:phantom_membrane"
+  },
+  "show_notification": true
+}

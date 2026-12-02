@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "Q": "minecraft:quartz",
+    "R": "minecraft:raw_iron"
+  },
+  "pattern": [
+    " R ",
+    "RQ ",
+    "   "
+  ],
+  "result": {
+    "id": "minecraft:prismarine_shard"
+  },
+  "show_notification": true
+}

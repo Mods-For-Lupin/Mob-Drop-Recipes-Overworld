@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "Q": "minecraft:quartz"
+  },
+  "pattern": [
+    " Q ",
+    "QAQ",
+    " Q "
+  ],
+  "result": {
+    "id": "minecraft:phantom_membrane"
+  },
+  "show_notification": true
+}

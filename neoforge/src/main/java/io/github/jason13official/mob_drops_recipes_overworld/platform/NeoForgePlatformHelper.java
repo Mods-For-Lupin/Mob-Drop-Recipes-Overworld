@@ -1,5 +1,6 @@
 package io.github.jason13official.mob_drops_recipes_overworld.platform;
 
+import net.minecraft.world.item.CreativeModeTab;
 import io.github.jason13official.mob_drops_recipes_overworld.platform.services.IPlatformHelper;
 import java.nio.file.Path;
 import net.neoforged.fml.ModList;
@@ -29,5 +30,11 @@ public class NeoForgePlatformHelper implements IPlatformHelper {
   public Path getGameDirectory() {
 
     return FMLLoader.getCurrent().getGameDir();
+  }
+
+  @Override
+  public CreativeModeTab.Builder tabBuilder() {
+
+    return CreativeModeTab.builder();
   }
 }

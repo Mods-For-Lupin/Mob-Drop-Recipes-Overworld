@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": "minecraft:feather"
+  },
+  "pattern": [
+    "   ",
+    " F ",
+    "   "
+  ],
+  "result": {
+    "id": "minecraft:string"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:prismarine_shard"
+  },
+  "pattern": [
+    "E  ",
+    " E ",
+    "   "
+  ],
+  "result": {
+    "id": "minecraft:prismarine_crystals"
+  },
+  "show_notification": true
+}
